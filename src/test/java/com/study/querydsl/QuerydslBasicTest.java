@@ -639,7 +639,7 @@ public class QuerydslBasicTest {
     }
 
     @Test
-    @Commit
+//    @Commit
     void bulkUpdate() {
         // 벌크 연산은 영속성컨텍스트의 값과 DB의 값이 달라짐.
         long count = queryFactory
